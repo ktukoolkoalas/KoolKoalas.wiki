@@ -4,6 +4,8 @@ KoolKoalas - edukacinio tipo žaidimas nukreiptas į jaunesnę auditoriją. Šiu
 
 Žaidimo tikslas - mažinti šiukšles mieste ir sukurti gerą aplinką koaloms. Mažinti taršą galima žaidžiant mini žaidimus. Sužaidus vieną mini žaidimą, progreso linija papilnėja ir mieste po truputį dingsta šiukšlės. 
 
+![](https://github.com/ktukoolkoalas/Paveiksliukai/blob/master/miestas.PNG)
+
 ## Mini žaidimai
 
 Yra 3 mini žaidimai:
@@ -26,6 +28,8 @@ Už sužaistus žaidimus ne tik didėja progresas ir kartu su progresu mažėja 
 
 Jau aptarėme, kad laimėjus žaidimą galima gauti pinigų. Tačiau tai ne vienintelis būdas. Pinigų taip pat galima gauti rūpinantis savo koala. Šalia miesto yra miškas, kurio viduryje galime matyti koalą. Paspaudus ant koalos atsirandame jos priežiūros lange. Žaidėjas gali maitinti, maudyti ir žaisti su koala. Visi šie veiksmai didina koalos laimės būseną. Kol koala yra laiminga, ji pasyviai generuoja pinigus. 
 
+![](https://github.com/ktukoolkoalas/Paveiksliukai/blob/master/rupinimasis%20koala.PNG)
+
 Koala Koins taip pat galima gauti kasdien įsijungus žaidimą ir miesto scenos dešinės pusės viršuje paspaudus ant kasdienio piniginio apdovanojimo. 
 
 Dar vienas pinigų šaltinis - rezervate esančių šiukšlių surinkimas. Rezervatą žaidėjas gali rasti paspaudęs ant šalia miesto esančio miško. 
@@ -33,3 +37,5 @@ Dar vienas pinigų šaltinis - rezervate esančių šiukšlių surinkimas. Rezer
 ### Koala Koins išleidimas
 
 Šalia miesto yra miškas. Paspaudus ant bet kurios miško dalies, žaidėjas yra perkeliamas į rezervatą. Žaidėjas už surinktus Koala Koins gali pirkti daiktus savo rezervatui. Nupirktus daiktus galima padėti bet kurioje rezervato vietoje.
+![](https://github.com/ktukoolkoalas/Paveiksliukai/blob/master/rezervatas.PNG)
+![](https://github.com/ktukoolkoalas/Paveiksliukai/blob/master/parduotuve.PNG)
