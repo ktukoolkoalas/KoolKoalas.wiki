@@ -5,3 +5,4 @@ KoolKoalas - edukacinio tipo žaidimas nukreiptas į jaunesnę auditoriją. Šiu
 Yra 3 mini žaidimai:
 
 1. **Veganiškas restorano žaidimas.** Tai yra atminties tipo žaidimas. Pasirodo produktai, po kelių sekundžių dingsta, o žaidėjui reikia atsiminti ir sudėlioti užsakymą iš tų pačių produktų. 
+![](https://github.com/ktukoolkoalas/Paveiksliukai/blob/master/restoranas.PNG)
